@@ -2,7 +2,7 @@
 #define FACILITY_H
 
 #include <string>
-
+//struct to represent a facility
 struct Facility
 {
     std::string id;
