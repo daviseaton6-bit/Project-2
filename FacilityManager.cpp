@@ -9,11 +9,7 @@
 
 using namespace std;
 
-/*
---------------------------------------------------
-Helper Functions
---------------------------------------------------
-*/
+//helper functions
 
 string FacilityManager::trim(string str)
 {
@@ -61,11 +57,7 @@ bool FacilityManager::validID(string id)
     return true;
 }
 
-/*
---------------------------------------------------
-Load Facilities
---------------------------------------------------
-*/
+//load facilities
 
 bool FacilityManager::loadFacilities(
     const string& filename,
@@ -229,11 +221,7 @@ bool FacilityManager::loadFacilities(
     return true;
 }
 
-/*
---------------------------------------------------
-Display All Facilities
---------------------------------------------------
-*/
+//display facilities
 
 void FacilityManager::displayFacilities() const
 {
@@ -261,11 +249,7 @@ void FacilityManager::displayFacilities() const
          << endl;
 }
 
-/*
---------------------------------------------------
-Search By ID
---------------------------------------------------
-*/
+//search by ID
 
 void FacilityManager::searchByID(
     const std::string& input)
@@ -303,11 +287,7 @@ void FacilityManager::searchByID(
          << endl;
 }
 
-/*
---------------------------------------------------
-Search By Name
---------------------------------------------------
-*/
+//search by name
 
 void FacilityManager::searchByName(
     const string& input)
@@ -339,11 +319,7 @@ void FacilityManager::searchByName(
          << endl;
 }
 
-/*
---------------------------------------------------
-Search By Category
---------------------------------------------------
-*/
+//search by category
 
 void FacilityManager::searchByCategory(
     const string& input)
@@ -375,11 +351,7 @@ void FacilityManager::searchByCategory(
          << endl;
 }
 
-/*
---------------------------------------------------
-Category Report
---------------------------------------------------
-*/
+//category report
 
 void FacilityManager::categoryReport()
 {

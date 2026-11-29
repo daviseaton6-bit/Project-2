@@ -270,3 +270,81 @@ Actual:   Highest degree (3): Library, Student Union
           Connected components: 2
 
 END OF FINAL TREE TESTING
+
+FINAL HASH TESTING
+
+Test 1: Search by Facility Name (Multiple Matches)
+Input:    Menu Option 3
+          Room 101
+Expected: Display all facilities named "Room 101" and show match count
+Actual:   F005 | Room 101 | Engineering Building | Classroom
+          F007 | Room 101 | Business Building | Classroom
+
+          Matches: 2
+Result:   PASSED
+
+
+Test 2: Search by Facility Name (Case Insensitive)
+Input:    Menu Option 3
+          room 101
+Expected: Same results as "Room 101"
+Actual:   F005 | Room 101 | Engineering Building | Classroom
+          F007 | Room 101 | Business Building | Classroom
+
+          Matches: 2
+Result:   PASSED
+
+
+Test 3: Search by Facility Name (No Match)
+Input:    Menu Option 3
+          Lecture Hall Z
+Expected: No facilities found, Matches: 0
+Actual:   Matches: 0
+Result:   PASSED
+
+
+Test 4: Search by Category
+Input:    Menu Option 4
+          Computer Lab
+Expected: Display all facilities in category and count
+Actual:   F004 | Computer Lab A | Science Building | Computer Lab
+          F006 | Computer Lab B | Engineering Building | Computer Lab
+
+          Matches: 2
+Result:   PASSED
+
+
+Test 5: Search by Category (Case Insensitive)
+Input:    Menu Option 4
+          computer lab
+Expected: Same results as "Computer Lab"
+Actual:   F004 | Computer Lab A | Science Building | Computer Lab
+          F006 | Computer Lab B | Engineering Building | Computer Lab
+
+          Matches: 2
+Result:   PASSED
+
+
+Test 6: Search by Category (No Match)
+Input:    Menu Option 4
+          Medical Center
+Expected: No facilities found, Matches: 0
+Actual:   Matches: 0
+Result:   PASSED
+
+
+Test 7: Facility Category Report
+Input:    Menu Option 16
+Expected: Display category counts, percentages, and total
+Actual:   Library                  2       20.0%
+          Tutoring Center          1       10.0%
+          Student Services Office  1       10.0%
+          Computer Lab             2       20.0%
+          Classroom                3       30.0%
+          Recreation               1       10.0%
+
+          Total: 10
+Result:   PASSED
+
+
+END OF FINAL TESTING
