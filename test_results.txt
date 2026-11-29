@@ -201,3 +201,72 @@ Actual:   Error opening file: missing.txt
 Result:   PASSED
 
 END OF FILE LOADING TESTING
+
+FINAL TREE TESTING
+
+Test 1: Postorder Traversal
+Input:    Postorder traversal 
+Expected: Children before parents, root printed last
+Actual:   Computer Science Electrical Engineering College of Engineering Mathematics Physics College of Science University
+Result:   PASSED
+
+Test 2: Level-Order Traversal
+Input:    Level-order traversal 
+Expected: Departments level by level, left to right, root first
+Actual:   University College of Engineering College of Science Computer Science Electrical Engineering Mathematics Physics
+Result:   PASSED
+
+Test 3: Statistics for Empty Tree
+Input:    Department statistics with no departments.txt present
+Expected: Zero departments reported, height n/a
+Actual:   no departments loaded
+          total departments: 0
+          leaf departments: 0
+          tree height: n/a
+Result:   PASSED
+
+Test 4: Statistics for Root-Only Tree
+Input:    Department statistics with departments.txt containing only "University"
+Expected: total 1, leaf 1, height 0
+Actual:   total departments: 1
+          leaf departments: 1
+          tree height: 0
+Result:   PASSED
+
+Test 5: Statistics for Sample Tree
+Input:    Department statistics with the sample departments.txt
+Expected: total 7, leaf 4 (Computer Science, Electrical Engineering, Mathematics, Physics), height 2
+Actual:   total departments: 7
+          leaf departments: 4
+          tree height: 2
+Result:   PASSED
+
+Test 6: Category Report with Capitalization Differences
+Input:    Category report with facilities.txt containing
+          "Computer Lab", "computer lab", "COMPUTER LAB", and "Library"
+Expected: Case differences grouped as one Computer Lab category; totals 4
+Actual:   Computer Lab             3       75.0%
+          Library                  1       25.0%
+
+          Total: 4
+Result:   PASSED
+
+Test 7: Category Report with No Facilities
+Input:    Category report with facilities.txt containing no records
+Expected: "No facilities available." message and zero total
+Actual:   No facilities available.
+          Total: 0
+Result:   PASSED
+
+Test 8: Connectivity Report with Isolated Building and Degree Tie
+Input:    Graph connectivity report (menu choice 17) with modified connections.txt
+          (Library and Student Union each degree 3, Observatory still isolated)
+Expected: Highest degree (3): Library, Student Union
+          Isolated buildings: Observatory
+          Connected components: 2
+Result:   PASSED
+Actual:   Highest degree (3): Library, Student Union
+          Isolated buildings: Observatory
+          Connected components: 2
+
+END OF FINAL TREE TESTING
